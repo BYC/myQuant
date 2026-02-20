@@ -1,0 +1,40 @@
+{
+  "strategies": {
+    "moving_average_cross": {
+      "profiles": {
+        "intraday_fast": {
+          "short_window": 5,
+          "long_window": 20
+        },
+        "swing_slow": {
+          "short_window": 10,
+          "long_window": 60
+        }
+      }
+    },
+    "rsi_reversion": {
+      "profiles": {
+        "default": {
+          "period": 14,
+          "oversold": 30,
+          "overbought": 70
+        },
+        "aggressive": {
+          "period": 9,
+          "oversold": 25,
+          "overbought": 75
+        }
+      }
+    },
+    "breakout": {
+      "profiles": {
+        "trend_follow": {
+          "window": 20
+        },
+        "long_term": {
+          "window": 55
+        }
+      }
+    }
+  }
+}
